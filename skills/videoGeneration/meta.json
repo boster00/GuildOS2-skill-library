@@ -1,0 +1,6 @@
+{
+  "name": "videoGeneration",
+  "description": "Make English or Chinese presenter videos locally with a consenting speaker’s voice and likeness, lip sync, background removal and animated HTML slides.",
+  "author": "GuildOS",
+  "status": "active"
+}
