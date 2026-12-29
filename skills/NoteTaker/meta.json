@@ -1,0 +1,6 @@
+{
+  "name": "NoteTaker",
+  "description": "Maintain a session note across turns. Track numbered objectives, calculate progress, preserve user decisions, flag conflicts and link the latest four-point report.",
+  "author": "GuildOS",
+  "status": "active"
+}
