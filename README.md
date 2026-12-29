@@ -2,7 +2,7 @@
 
 Public skill library for GuildOS2. Each `skills/<name>/` holds a self-contained skill (`SKILL.md` + `meta.json`), packaged from the GuildOS guild and redacted for public release. Consumers vendor a skill folder pinned at a commit SHA; contribute via PR.
 
-59 skills:
+60 skills:
 - **3rdtimeisthecharm** — 3rdtimeisthecharm, aka 3TITC. Iteratively IMPROVE / REFINE / TIGHTEN / POLISH a PROMPT (or any artifact) by getting a SECOND OPINION from a 
 - **asana** — Read tasks and projects from Asana workspaces. Read all incomplete tasks from a project (by name or ID) with titles, notes, sections, assign
 - **aws** — Access the AWS console via Claude-in-Chrome and configure MCP server access to AWS so future Claude Code sessions can hit AWS APIs through M
@@ -59,6 +59,7 @@ Public skill library for GuildOS2. Each `skills/<name>/` holds a self-contained 
 - **troubleshooting** — Sage-owned claim-verification + resolution substrate. ANY claimed block/error/issue OR claimed done/fixed/verified is FIRST independently re
 - **trustTheBigBoy** — [CONCLUDED 2026-06-09 — EXPERIMENT_ACTIVE=false; all gates now enforce] YOLO-vs-NORMAL A/B harness that evaluated whether Opus 4.8 needs les
 - **uniprot** — Per-endpoint map of UniProt data: per-protein .txt flat-file (live REST), per-organism reference-proteome .dat.gz (bulk), TSV column export,
+- **videoGeneration** — Make English or Chinese presenter videos locally with a consenting speaker’s voice and likeness, lip sync, background removal and animated HTML slides.
 - **whittler** — Curb over-engineering AT CODE-WRITE TIME: write the minimum working code, nothing speculative. Triggers on: don't over-engineer, keep it min
 - **worker** — Adventurers whose role is shipping quest deliverables: claim, execute, ship per deliverable, submit for purrview, address feedback or escala
 - **zoho** — Search Zoho Books/CRM modules and read Zoho Mail inbox via shared OAuth. Unified search across Zoho Books (sales orders, invoices, bills, ..
